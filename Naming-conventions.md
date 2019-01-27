@@ -1,0 +1,1 @@
+This page for the naming conventions in project.

@@ -1,1 +1,0 @@
-This page is set for coding conventions.

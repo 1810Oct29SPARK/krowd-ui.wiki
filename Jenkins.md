@@ -1,1 +1,0 @@
-Jenkins will be taking care of final testing and packaging this project from in both the UI and the server side.

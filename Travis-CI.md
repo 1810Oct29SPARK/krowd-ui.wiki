@@ -1,1 +1,2 @@
 Our Travis CI is set up for three separate buckets connect to our master, dev and captain branches. Sonar cloud is being used in order to check the recent pushes on the branches and test the code for any bugs or code smells.
+Our Travis CI is set up for three separate buckets connect to our master, dev and captain branches. Sonar cloud is being used in order to check the recent pushes on the branches and test the code for any bugs or code smells. Travis will send build information to the slack every time it passes or fails.

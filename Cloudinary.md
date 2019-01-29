@@ -1,0 +1,1 @@
+We are using cloudinary in order to upload files into the project and allow users to see image files on the project.

@@ -1,0 +1,1 @@
+Our Sonar cloud is set up by using Travis CI. Whenever a pull request or push is made to the S3 bucket it will be monitored by the Travis CI which will attempt to build and test the requests. Once it is finished, SonarCloud will take in the data and test it through its quality gates which will in the end show us exactly what kind of bug their may be.
